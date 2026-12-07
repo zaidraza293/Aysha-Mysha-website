@@ -364,7 +364,7 @@ if (filterBar === null && enquiryForm === null) {
 // ============================================================
 document.documentElement.classList.add("reveal-ready");
 const revealTargets = document.querySelectorAll(
-  "main section, .category-card, .product-card, .feature-card, .process-step, .stat, .contact-box, .statement .container"
+  ".category-card, .product-card, .feature-card, .process-step, .stat, .contact-box, .statement .container"
 );
 revealTargets.forEach((el, index) => {
   el.classList.add("reveal");
@@ -380,7 +380,7 @@ if ("IntersectionObserver" in window) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+  }, { threshold: 0.01, rootMargin: "0px 0px 100px 0px" });
   revealTargets.forEach(el => revealObserver.observe(el));
 } else {
   revealTargets.forEach(el => el.classList.add("is-visible"));
