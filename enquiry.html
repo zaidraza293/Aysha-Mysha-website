@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesale Enquiry | Aysha Mysha</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky navigation bar -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo wordmark" aria-label="Aysha Mysha home"><img src="images/logo.png" alt="Aysha Mysha"></a>
+            <button type="button" class="menu-button" id="menu-button">Menu</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Collections</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="why-choose.html">Why Choose Us</a></li>
+                <li><a href="enquiry.html" class="nav-cta">Enquire Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Wholesale enquiry</p>
+                <h1>Let’s talk wholesale.</h1>
+                <p>Tell us a little about your business and the styles you are interested in. Your enquiry will open in WhatsApp so you can review and send it directly.</p>
+            </div>
+        </section>
+
+        <section class="section section-cream" id="contact">
+            <div class="container form-layout">
+                <div>
+                    <h2>Your enquiry</h2>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite">Complete the details below. We’ll prepare a message for WhatsApp.</p>
+                    <form id="enquiry-form" novalidate>
+                        <div class="form-grid">
+                            <div>
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" name="Full Name" class="field-input" required minlength="2" maxlength="80">
+                                <span class="error-message" id="full-name-error"></span>
+                            </div>
+                            <div>
+                                <label for="business-name">Business / Company Name</label>
+                                <input type="text" id="business-name" name="Business Name" class="field-input" required minlength="2" maxlength="100">
+                                <span class="error-message" id="business-name-error"></span>
+                            </div>
+                            <div>
+                                <label for="phone">Phone Number</label>
+                                <input type="text" id="phone" name="Phone Number" class="field-input" required minlength="10" maxlength="20">
+                                <span class="error-message" id="phone-error"></span>
+                            </div>
+                            <div>
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" class="field-input" required maxlength="100">
+                                <span class="error-message" id="email-error"></span>
+                            </div>
+                            <div>
+                                <label for="city">City / Location</label>
+                                <input type="text" id="city" name="City" class="field-input" required minlength="2" maxlength="80">
+                                <span class="error-message" id="city-error"></span>
+                            </div>
+                            <div>
+                                <label for="category">Interested Product Category</label>
+                                <select id="category" name="Product Category" class="field-input" required>
+                                    <option value="">Select a category</option>
+                                    <option value="A-Line Kurtis">A-Line Kurtis</option>
+                                    <option value="Co-ord Sets">Co-ord Sets</option>
+                                    <option value="Pakistani Palazzo Sets">Pakistani Palazzo Sets</option>
+                                    <option value="Kurtis with Farshi Shalwar">Kurtis with Farshi Shalwar</option>
+                                    <option value="Anarkali Kurtis">Anarkali Kurtis</option>
+                                    <option value="Straight Fit Kurtis">Straight Fit Kurtis</option>
+                                </select>
+                                <span class="error-message" id="category-error"></span>
+                            </div>
+                            <div>
+                                <label for="quantity">Estimated Order Quantity (pieces)</label>
+                                <input type="number" id="quantity" name="Order Quantity" class="field-input" required>
+                                <span class="field-hint">Minimum <span class="moq-text">50</span> pieces</span>
+                                <span class="error-message" id="quantity-error"></span>
+                            </div>
+                            <div>
+                                <p class="field-label">Preferred order type</p>
+                                <input type="radio" id="label-yes" name="Order Type" value="Wholesale collection order">
+                                <label for="label-yes" class="inline-label">Wholesale collection</label>
+                                <input type="radio" id="label-no" name="Order Type" value="Discuss requirements">
+                                <label for="label-no" class="inline-label">Discuss requirements</label>
+                                <span class="error-message" id="private-label-error"></span>
+                            </div>
+                            <div class="full">
+                                <label for="message">Additional Requirements</label>
+                                <textarea id="message" name="Additional Requirements" class="field-input" maxlength="1000"></textarea>
+                            </div>
+                        </div>
+                        <div class="button-row">
+                            <button type="submit" class="button" id="submit-button">Continue to WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="contact-box">
+                    <h2>Prefer to talk?</h2>
+                    <p>5/202 Lalita Park, Laxmi Nagar, New Delhi 110092</p>
+                    <p>Phone and WhatsApp: <a href="tel:+918860768905">+91 88607 68905</a></p>
+                    <p>Email: <a href="mailto:ayshamysha.in@gmail.com">ayshamysha.in@gmail.com</a></p>
+                    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=5%2F202%20Lalita%20Park%20Laxmi%20Nagar%20New%20Delhi%20110092">Open in Google Maps</a></p>
+                    <h3>Opening hours</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday to Saturday</td>
+                                <td>11 am to 7 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="button-row">
+                        <a href="https://wa.me/918860768905" class="button whatsapp-link">Order on WhatsApp</a>
+                        <a href="tel:+918860768905" class="button button-outline">Call Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-title">Aysha Mysha</h2>
+                <p>Women's ethnic wear manufacturer. From design to delivery, with care at every stage.</p>
+            </div>
+            <div>
+                <h2 class="footer-title">Contact</h2>
+                <p>5/202 Lalita Park, Laxmi Nagar, New Delhi 110092</p>
+                <p><a href="tel:+918860768905">+91 88607 68905</a></p>
+                <p><a href="mailto:ayshamysha.in@gmail.com">ayshamysha.in@gmail.com</a></p>
+            </div>
+            <div>
+                <h2 class="footer-title">Hours and social</h2>
+                <p>Monday to Saturday: 11 am to 7 pm</p>
+                <p><a href="https://www.instagram.com/ayshamysha.in/">Instagram: @ayshamysha.in</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="copyright">&copy; 2026 Aysha Mysha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp button (the message is filled in by script.js) -->
+    <a href="https://wa.me/918860768905" class="whatsapp-link whatsapp-float">WhatsApp Us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
